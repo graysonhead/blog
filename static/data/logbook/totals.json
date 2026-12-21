@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-16T04:58:33Z",
+  "fetched": "2026-12-21T20:07:33Z",
   "source": "MyFlightbook",
   "groups": [
     {
@@ -10,22 +10,22 @@
           "label": "Flights",
           "sub": "",
           "kind": "int",
-          "value": 34.0,
-          "display": "34"
+          "value": 35.0,
+          "display": "35"
         },
         {
           "label": "Total Time",
           "sub": "",
           "kind": "time",
-          "value": 44.4,
-          "display": "44.4"
+          "value": 46.3,
+          "display": "46.3"
         },
         {
           "label": "Cross Country",
           "sub": "",
           "kind": "time",
-          "value": 5.0,
-          "display": "5.0"
+          "value": 6.9,
+          "display": "6.9"
         },
         {
           "label": "Night",
@@ -52,8 +52,8 @@
           "label": "Dual Received",
           "sub": "",
           "kind": "time",
-          "value": 41.7,
-          "display": "41.7"
+          "value": 43.6,
+          "display": "43.6"
         },
         {
           "label": "PIC",
@@ -70,10 +70,10 @@
       "items": [
         {
           "label": "ASEL",
-          "sub": "92 Landings (23 Day, 9 Night)",
+          "sub": "95 Landings (23 Day, 9 Night)",
           "kind": "time",
-          "value": 44.4,
-          "display": "44.4"
+          "value": 46.3,
+          "display": "46.3"
         }
       ]
     },
@@ -85,8 +85,8 @@
           "label": "TAA (Technically Advanced Airplane)",
           "sub": "",
           "kind": "time",
-          "value": 27.5,
-          "display": "27.5"
+          "value": 29.4,
+          "display": "29.4"
         },
         {
           "label": "TAA (Technically Advanced Airplane) - PIC",

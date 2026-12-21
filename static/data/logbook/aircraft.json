@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-16T04:58:33Z",
+  "fetched": "2026-12-21T20:07:35Z",
   "source": "MyFlightbook",
   "types": [
     {
@@ -7,11 +7,11 @@
       "names": [
         "Piper Archer II"
       ],
-      "hours": 44.4,
-      "flights": 34,
-      "landings": 92,
+      "hours": 46.3,
+      "flights": 35,
+      "landings": 95,
       "tails": 6,
-      "display": "44.4"
+      "display": "46.3"
     }
   ],
   "aircraft": [
@@ -19,15 +19,15 @@
       "tail": "N30126",
       "model": "PA-28-181",
       "name": "Piper Archer II",
-      "hours": 27.5,
-      "flights": 20,
-      "landings": 52,
+      "hours": 29.4,
+      "flights": 21,
+      "landings": 55,
       "first": "2025-05-03",
-      "last": "2026-12-15",
+      "last": "2026-12-21",
       "image": "images/logbook/aircraft/overrides/N30126.jpg",
       "image_src": null,
       "credit": null,
-      "display": "27.5"
+      "display": "29.4"
     },
     {
       "tail": "N5231K",
