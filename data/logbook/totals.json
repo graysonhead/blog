@@ -1,0 +1,114 @@
+{
+  "fetched": "2026-12-26T16:48:01Z",
+  "source": "MyFlightbook",
+  "groups": [
+    {
+      "key": "core",
+      "name": "Standard Logbook Times",
+      "items": [
+        {
+          "label": "Flights",
+          "sub": "",
+          "kind": "int",
+          "value": 35.0,
+          "display": "35"
+        },
+        {
+          "label": "Total Time",
+          "sub": "",
+          "kind": "time",
+          "value": 46.3,
+          "display": "46.3"
+        },
+        {
+          "label": "Cross Country",
+          "sub": "",
+          "kind": "time",
+          "value": 6.9,
+          "display": "6.9"
+        },
+        {
+          "label": "Night",
+          "sub": "",
+          "kind": "time",
+          "value": 3.6,
+          "display": "3.6"
+        },
+        {
+          "label": "Instrument Time",
+          "sub": "(=0.0 Actual + 1.0 Simulated)",
+          "kind": "time",
+          "value": 1.0,
+          "display": "1.0"
+        },
+        {
+          "label": "Simulated Instrument",
+          "sub": "",
+          "kind": "time",
+          "value": 1.0,
+          "display": "1.0"
+        },
+        {
+          "label": "Dual Received",
+          "sub": "",
+          "kind": "time",
+          "value": 43.6,
+          "display": "43.6"
+        },
+        {
+          "label": "PIC",
+          "sub": "",
+          "kind": "time",
+          "value": 2.7,
+          "display": "2.7"
+        }
+      ]
+    },
+    {
+      "key": "catclass",
+      "name": "Times by Category/Class",
+      "items": [
+        {
+          "label": "ASEL",
+          "sub": "95 Landings (23 Day, 9 Night)",
+          "kind": "time",
+          "value": 46.3,
+          "display": "46.3"
+        }
+      ]
+    },
+    {
+      "key": "capabilities",
+      "name": "Times by Aircraft Features",
+      "items": [
+        {
+          "label": "TAA (Technically Advanced Airplane)",
+          "sub": "",
+          "kind": "time",
+          "value": 29.4,
+          "display": "29.4"
+        },
+        {
+          "label": "TAA (Technically Advanced Airplane) - PIC",
+          "sub": "",
+          "kind": "time",
+          "value": 2.0,
+          "display": "2.0"
+        }
+      ]
+    },
+    {
+      "key": "properties",
+      "name": "Other Times and Counts",
+      "items": [
+        {
+          "label": "Takeoffs - Night",
+          "sub": "",
+          "kind": "int",
+          "value": 10.0,
+          "display": "10"
+        }
+      ]
+    }
+  ]
+}
