@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-11-17T03:54:02Z",
+  "fetched": "2026-12-28T21:25:17Z",
   "source": "MyFlightbook",
   "groups": [
     {
@@ -10,22 +10,22 @@
           "label": "Flights",
           "sub": "",
           "kind": "int",
-          "value": 31.0,
-          "display": "31"
+          "value": 36.0,
+          "display": "36"
         },
         {
           "label": "Total Time",
           "sub": "",
           "kind": "time",
-          "value": 40.0,
-          "display": "40.0"
+          "value": 47.9,
+          "display": "47.9"
         },
         {
           "label": "Cross Country",
           "sub": "",
           "kind": "time",
-          "value": 5.0,
-          "display": "5.0"
+          "value": 8.5,
+          "display": "8.5"
         },
         {
           "label": "Night",
@@ -52,15 +52,15 @@
           "label": "Dual Received",
           "sub": "",
           "kind": "time",
-          "value": 38.8,
-          "display": "38.8"
+          "value": 43.6,
+          "display": "43.6"
         },
         {
           "label": "PIC",
           "sub": "",
           "kind": "time",
-          "value": 1.2,
-          "display": "1.2"
+          "value": 4.3,
+          "display": "4.3"
         }
       ]
     },
@@ -70,10 +70,10 @@
       "items": [
         {
           "label": "ASEL",
-          "sub": "85 Landings (21 Day, 9 Night)",
+          "sub": "97 Landings (23 Day, 9 Night)",
           "kind": "time",
-          "value": 40.0,
-          "display": "40.0"
+          "value": 47.9,
+          "display": "47.9"
         }
       ]
     },
@@ -85,15 +85,15 @@
           "label": "TAA (Technically Advanced Airplane)",
           "sub": "",
           "kind": "time",
-          "value": 23.1,
-          "display": "23.1"
+          "value": 29.4,
+          "display": "29.4"
         },
         {
           "label": "TAA (Technically Advanced Airplane) - PIC",
           "sub": "",
           "kind": "time",
-          "value": 0.5,
-          "display": "0.5"
+          "value": 2.0,
+          "display": "2.0"
         }
       ]
     },
