@@ -1,0 +1,44 @@
+{
+  "id": 36304223,
+  "date": "2026-12-28",
+  "tail": "N5231K",
+  "model": "PA-28-181, Piper Archer II",
+  "route": "GTU AQO GTU",
+  "stats": [
+    {
+      "key": "total",
+      "label": "Logged",
+      "kind": "time",
+      "value": 1.6,
+      "display": "1.6"
+    },
+    {
+      "key": "pic",
+      "label": "PIC",
+      "kind": "time",
+      "value": 1.6,
+      "display": "1.6"
+    },
+    {
+      "key": "xc",
+      "label": "Cross-country",
+      "kind": "time",
+      "value": 1.6,
+      "display": "1.6"
+    },
+    {
+      "key": "landings",
+      "label": "Landings",
+      "kind": "int",
+      "value": 2,
+      "display": "2"
+    }
+  ],
+  "telemetry": true,
+  "metar": {
+    "station": "KGTU",
+    "time": "2026-12-28T15:55Z",
+    "raw": "KGTU 281555Z 00000KT 10SM CLR 10/00 A3032 RMK AO2 SLP271 T01000000"
+  },
+  "takeoff": "2026-12-28T16:08:32Z"
+}

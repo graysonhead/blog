@@ -17,7 +17,8 @@ Stdlib only. Commands:
                         that hasn't been snapshotted yet. This is what CI runs.
 
 Client credentials come from --client-id/--client-secret, MFB_CLIENT_ID /
-MFB_CLIENT_SECRET, or ~/.config/mfb-sync/client.json. Register a client at
+MFB_CLIENT_SECRET, or .mfb-client.json (repo root,
+gitignored) or ~/.config/mfb-sync/client.json. Register a client at
 https://myflightbook.com/logbook/mvc/oAuth with the totals, readflight, readaircraft and visited scopes and a
 callback of https://localhost:8765/callback (or pass --redirect-uri to match
 whatever you registered).
@@ -56,8 +57,12 @@ RESOURCE_URL = f"{BASE}/OAuthResource"
 DEFAULT_REDIRECT = "https://localhost:8765/callback"
 DEFAULT_SCOPE = "totals readflight readaircraft visited"
 TOKEN_PATH = Path(os.environ.get("MFB_TOKEN_FILE", Path.home() / ".config/mfb-sync/tokens.json"))
-CLIENT_PATH = Path(os.environ.get("MFB_CLIENT_FILE", Path.home() / ".config/mfb-sync/client.json"))
 REPO_ROOT = Path(__file__).resolve().parent.parent
+# Client credentials file: $MFB_CLIENT_FILE, else the gitignored
+# .mfb-client.json at the repo root if present, else ~/.config/mfb-sync/.
+_LOCAL_CLIENT = REPO_ROOT / ".mfb-client.json"
+CLIENT_PATH = Path(os.environ.get("MFB_CLIENT_FILE") or (
+    _LOCAL_CLIENT if _LOCAL_CLIENT.exists() else Path.home() / ".config/mfb-sync/client.json"))
 TOTALS_OUT = REPO_ROOT / "static/data/logbook/totals.json"
 AIRCRAFT_OUT = REPO_ROOT / "static/data/logbook/aircraft.json"
 # Aircraft photos. Sync writes only to auto/; overrides/ is yours. A file
@@ -110,6 +115,7 @@ def client_creds(args):
         conf = json.loads(CLIENT_PATH.read_text())
         cid = cid or conf.get("client_id")
         secret = secret or conf.get("client_secret")
+    cid, secret = (cid or "").strip(), (secret or "").strip()
     if not cid or not secret:
         die(f"no client credentials: create {CLIENT_PATH} or set MFB_CLIENT_ID / MFB_CLIENT_SECRET")
     return cid, secret
